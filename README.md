@@ -12,6 +12,3 @@
 - phpMyAdmin
 - XAMPP
 
-## Contenu
-Chaque fichier SQL contient la création des tables, l'insertion des données et les différente opérations demandées dans les exercices.
-
