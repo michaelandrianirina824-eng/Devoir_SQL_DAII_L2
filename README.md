@@ -1,8 +1,4 @@
 # TP SQL – DAII L2 – Année 2026-2027
-
-## Présentation
-Ce dépôt contient les travaux pratiques SQL réalisés dans le cadre de la formation DAII L2 pour l'année universitaire 2026-2027.
-
 ## Exercices réalisés
 1. Gestion hospitalière
 2. Gestion commerciale
